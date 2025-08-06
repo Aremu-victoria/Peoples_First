@@ -1,0 +1,10 @@
+/* Add hover effect for Login and Register buttons in Navbar */
+.login-btn:hover, .register-btn:hover {
+  background-color: #03346c !important;
+  color: #fff !important;
+}
+.login-btn:active, .register-btn:active {
+  background-color: #03346c !important;
+  color: #fff !important;
+  border: 1px solid #03346c !important;
+}
